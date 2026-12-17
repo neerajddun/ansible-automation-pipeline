@@ -1,6 +1,6 @@
 #  My first file
 
-- hosts: demo
+- hosts: dev
   user: ansible
   become: yes
   connection: ssh
