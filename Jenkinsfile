@@ -23,7 +23,7 @@ pipeline {
              inventory: 'dev.inv', 
              playbook: 'file.yaml', 
              become: 'true',
-             colorized: 'true'
+             Colorized: 'true'
             }
         }
 
