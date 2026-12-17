@@ -17,14 +17,13 @@ pipeline {
 
             steps {
                              
-            ansiblePlaybook credentialsId: 'private-key',
-                                disableHostKeyChecking: true,
-                                installation: 'Ansible',
-                                inventory: 'dev.inv',
-                                playbook: 'file.yaml',
-                                become: true,
-                                colorized: true
-            }
+            ansiblePlaybook colorized: true, credentialsId: 'private-key',
+             disableHostKeyChecking: true, 
+             installation: 'ansible', 
+             inventory: 'dev.inv', 
+             playbook: 'file.yaml', 
+             become: 'true',
+             colorized: 'true'
         }
     }
 
