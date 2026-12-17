@@ -24,8 +24,8 @@ pipeline {
              playbook: 'file.yaml', 
              become: 'true',
              colorized: 'true'
+            }
         }
+
     }
-
-
 }
