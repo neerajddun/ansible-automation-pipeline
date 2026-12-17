@@ -22,8 +22,7 @@ pipeline {
              installation: 'ansible', 
              inventory: 'dev.inv', 
              playbook: 'file.yaml', 
-             become: true,
-             colorized: true
+             become: true
             }
         }
 
